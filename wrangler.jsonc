@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "bynext-admin",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "bynext-admin" }],
+  // Endereço gratuito da Cloudflare (*.workers.dev). Domínio próprio: depois, com aprovação.
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true }
+  // Chaves NÃO ficam aqui: são cadastradas como "secrets" na Cloudflare (wrangler secret put).
+}
