@@ -48,8 +48,12 @@ export function Shell({
               <div className="muted small">{user.detalhe}</div>
             </div>
           </div>
+          <Link href="/definir-senha" className="btn btn-ghost" style={{ marginTop: 10, paddingLeft: 0 }}>
+            <span style={{ width: 16, height: 16, display: "block" }}><Icon name="key" /></span>
+            Trocar senha
+          </Link>
           <form action={sairAction}>
-            <button type="submit" className="btn btn-ghost" style={{ marginTop: 10, paddingLeft: 0 }}>
+            <button type="submit" className="btn btn-ghost" style={{ paddingLeft: 0 }}>
               <span style={{ width: 16, height: 16, display: "block" }}><Icon name="logout" /></span>
               Sair
             </button>

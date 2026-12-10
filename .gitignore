@@ -57,3 +57,4 @@ ACESSO-DONA.local.txt
 # Qualquer arquivo local com chaves ou senhas
 *.local
 *.local.txt
+!.env.example

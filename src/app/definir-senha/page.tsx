@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { AuthLayout } from "@/components/AuthLayout";
 import { definirSenha } from "../login/actions";
@@ -24,6 +25,7 @@ export default function DefinirSenhaPage() {
         </div>
         <button className="btn btn-primary btn-block" type="submit" disabled={pending}>{pending ? "Salvando…" : "Salvar senha"}</button>
       </form>
+      <Link href="/" className="btn btn-ghost small" style={{ paddingLeft: 0, marginTop: 14 }}>← Voltar ao painel</Link>
     </AuthLayout>
   );
 }
